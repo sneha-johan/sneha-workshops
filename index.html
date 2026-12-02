@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Sneha Sajo George">
+  <title>Sneha Sajo | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#about" aria-label="Go to home">S<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="about">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="status-dot"></span> Welcome to my portfolio</p>
+        <p class="branch-badge" id="branchBadge"></p>
+        <h1>Hi, I'm <span id="nameText"></span><span class="accent">.</span></h1>
+        <p class="hero-bio" id="bioText"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="#hobbies">My interests</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-symbol">&lt;<span>/</span>&gt;</div>
+        <span class="floating-chip chip-one">Build</span>
+        <span class="floating-chip chip-two">Learn</span>
+        <span class="floating-chip chip-three">Create</span>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I USE</p>
+        <h2>Skills <span class="accent">&</span> Tools</h2>
+        <p>A growing toolkit for turning ideas into useful things.</p>
+      </div>
+      <div class="skills-list" id="skillsList"></div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT I'VE BEEN MAKING</p>
+        <h2>Featured Projects</h2>
+        <p>Small steps, experiments, and things built while learning.</p>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section class="section container" id="hobbies">
+      <div class="section-heading">
+        <p class="eyebrow">OUTSIDE THE CODE</p>
+        <h2>Hobbies <span class="accent">&</span> Interests</h2>
+        <p>The things that keep me curious and inspired.</p>
+      </div>
+      <div class="hobbies-list" id="hobbiesList"></div>
+      <form class="add-hobby-form" id="addHobbyForm">
+        <label for="hobbyInput">Add an interest</label>
+        <div class="add-hobby-controls">
+          <input id="hobbyInput" type="text" placeholder="Try: 🎸 Guitar" maxlength="50" autocomplete="off">
+          <button class="button button-primary" type="submit">+ Add Hobby</button>
+        </div>
+        <p class="form-hint" id="formHint" aria-live="polite">Type an emoji and hobby name, then add it to the list.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Designed & built by <strong id="footerName"></strong></p>
+      <div class="social-links">
+        <a id="githubLink" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a id="linkedinLink" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </div>
+      <p class="copyright">© <span id="currentYear"></span> All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
